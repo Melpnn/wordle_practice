@@ -3,3 +3,8 @@ dist/
 .env
 *.log
 .DS_Store
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
